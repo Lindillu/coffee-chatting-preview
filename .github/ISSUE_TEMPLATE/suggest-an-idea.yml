@@ -1,0 +1,15 @@
+name: Suggest an idea
+description: Tell us what would make you come back for another coffee.
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you add or change?
+      description: Tell us what you wanted to do and how you wish it worked. English or Chinese is welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: When would you use it?
+      description: A quick example from a real visit to the café helps us understand the idea.

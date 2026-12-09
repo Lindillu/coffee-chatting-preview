@@ -1,0 +1,30 @@
+name: Report a problem
+description: Tell us where the café got in your way.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Tell us what you were trying to do, what you expected, and what actually happened.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser or app
+      placeholder: iPhone 15, Safari, web preview
+  - type: dropdown
+    id: view
+    attributes:
+      label: Where did it happen?
+      options:
+        - 3D Mode
+        - Desktop Mode
+        - Deep Code Disguise
+        - Sign-in or entry queue
+        - Other or unsure
+  - type: textarea
+    id: details
+    attributes:
+      label: Steps or screenshot
+      description: Add any details that help us reproduce it. Please omit phone numbers, verification codes, and private conversations.
